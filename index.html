@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurante Todo en Uno</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<img src="logo.jpg" class="logo">
+
+<h1>Restaurante Todo en Uno</h1>
+
+<nav>
+
+<a href="#inicio">Inicio</a>
+<a href="#menu">Menú</a>
+<a href="#nosotros">Nosotros</a>
+<a href="#horario">Horario</a>
+<a href="#contacto">Contacto</a>
+
+</nav>
+
+</header>
+
+<section id="inicio" class="inicio">
+
+<div class="caja">
+
+<h2>¡Bienvenidos!</h2>
+
+<p>
+
+Aquí estamos para brindarle el mejor servicio a nuestros clientes.
+Disfruta de nuestros deliciosos platos preparados con ingredientes frescos y la mejor atención.
+
+</p>
+
+<a href="#menu">
+<button>Ver Menú</button>
+</a>
+
+</div>
+
+</section>
+
+<section id="menu">
+
+<h2>Nuestro Menú</h2>
+
+<button class="categoria" onclick="mostrar('desayuno')">
+DESAYUNOS
+</button>
+
+<div id="desayuno" class="contenido">
+
+    <div class="tarjeta">
+    <img src="img1.jpg" alt="arepa con queso y huevo revuelto">
+
+    <button onclick="plato('d1')">
+        Arepa con queso y huevo revuelto
+    </button>
+
+    <div id="d1" class="detalle">
+        <p><strong>Ingredientes:</strong> Arepa con queso costeño y huevos con tomate y cebolla.</p>
+        <p><strong>Precio:</strong> $8.000</p>
+    </div>
+</div>
+
+<div class="tarjeta">
+    <img src="img2.jpg" alt="patacones con queso">
+
+    <button onclick="plato('d2')">
+        Patacones con queso
+    </button>
+
+    <div id="d2" class="detalle">
+        <p><strong>Ingredientes:</strong> Patacones con queso costeño.</p>
+        <p><strong>Precio:</strong> $9.000</p>
+    </div>
+</div>
+
+<div class="tarjeta">
+    <img src="img3.jpg" alt="chicarron en canasticas de platano">
+
+    <button onclick="plato('d3')">
+        Chicharron en canasticas de platano
+    </button>
+
+    <div id="d3" class="detalle">
+        <p><strong>Precio:</strong> $12.000</p>
+    </div>
+</div>
+
+<div class="tarjeta">
+    <img src="img4.jpg" alt="sandwich cubano">
+
+    <button onclick="plato('d4')">
+        Sandwich cubano
+    </button>
+
+    <div id="d4" class="detalle">
+        <p><strong>Ingredientes:</strong> Pan, lechuga, queso mozalera, tomate, mortadela.</p>
+        <p><strong>Precio:</strong> $6.000</p>
+    </div>
+</div>
+ 
+</div>
+
+<button class="categoria" onclick="mostrar('almuerzo')">
+ALMUERZOS
+</button>
+
+<div id="almuerzo" class="contenido">
+
+<div class="tarjeta">
+    <img src="img5.jpg" alt="Bandeja Paisa">
+
+    <button onclick="plato('a1')">
+        Bandeja Paisa
+    </button>
+
+    <div id="a1" class="detalle">
+        <p><strong>Ingredientes:</strong> Flijoles, carne molida, tajada de maduro, chicharron, chorizo, arroz, huevo, arepa y aguacate.</p>
+        <p><strong>Precio:</strong> $35.000</p>
+    </div>
+</div>
+
+<div class="tarjeta">
+    <img src="img6.jpg" alt="Pechuga Asada">
+
+    <button onclick="plato('a2')">
+        Pechuga Asada
+    </button>
+
+    <div id="a2" class="detalle">
+        <p><strong>Ingredientes:</strong> Pechuga de pollo, arroz y ensalada de lechuga con tomate y cebolla.</p>
+        <p><strong>Precio:</strong> $17.000</p>
+    </div>
+</div>
+
+<div class="tarjeta">
+    <img src="img7.jpg" alt="Carne Asada">
+
+    <button onclick="plato('a3')">
+        Carne Asada
+    </button>
+
+    <div id="a3" class="detalle">
+        <p><strong>Ingredientes:</strong> Carne de res, yuca y chimichurri.</p>
+        <p><strong>Precio:</strong> $16.000</p>
+    </div>
+</div>
+
+<div class="tarjeta">
+    <img src="img8.jpg" alt="Sopa de Pescado">
+
+    <button onclick="plato('a4')">
+        Sopa de Pescado
+    </button>
+
+    <div id="a4" class="detalle">
+        <p><strong>Ingredientes:</strong> Sopa de pescado, arroz con coco, patacones, pescado frito, yuca, aguacate.</p>
+        <p><strong>Precio:</strong> $30.000</p>
+    </div>
+</div>
+
+</div>
+
+<button class="categoria" onclick="mostrar('comidas rapidas')">
+COMIDAS RAPIDAS
+</button>
+
+<div id="comidas rapidas" class="contenido">
+
+<div class="tarjeta">
+    <img src="img9.jpg" alt="Hamburguesa Especial">
+
+    <button onclick="plato('c1')">
+        Hamburguesa Especial
+    </button>
+
+    <div id="c1" class="detalle">
+        <p><strong>Ingredientes:</strong> Carne de res, queso cheddar, lechuga, tomate, cebolla, salsa de la casa y papas a la francesa.</p>
+        <p><strong>Precio:</strong> $20.000</p>
+    </div>
+</div>
+
+<div class="tarjeta">
+    <img src="img10.jpg" alt="Perro Caliente">
+
+    <button onclick="plato('c2')">
+        Perro Caliente Especial
+    </button>
+
+    <div id="c2" class="detalle">
+        <p><strong>Ingredientes:</strong> Salchicha, queso rallado, cebolla caramelizada, ripio, tocineta y salsas.</p>
+        <p><strong>Precio:</strong> $12.000</p>
+    </div>
+</div>
+
+<div class="tarjeta">
+    <img src="img11.jpg" alt="Pizza Personal">
+
+    <button onclick="plato('c3')">
+        Pizza Personal
+    </button>
+
+    <div id="c3" class="detalle">
+        <p><strong>Ingredientes:</strong> Masa artesanal, salsa de tomate, queso mozzarella, jamón y orégano.</p>
+        <p><strong>Precio:</strong> $17.000</p>
+    </div>
+</div>
+
+<div class="tarjeta">
+    <img src="img12.jpg" alt="Salchipapa">
+
+    <button onclick="plato('c4')">
+        Salchipapa 
+    </button>
+
+    <div id="c4" class="detalle">
+        <p><strong>Ingredientes:</strong> Papas, salchicha, pollo desmechado, queso rallado y salsas.</p>
+        <p><strong>Precio:</strong> $12.000</p>
+    </div>
+</div>
+
+</div>
+
+<button class="categoria" onclick="mostrar('bebidas')">
+BEBIDAS
+</button>
+
+<div id="bebidas" class="contenido">
+
+<div class="tarjeta">
+    <img src="img13.jpg" alt="Limonada Natural">
+
+    <button onclick="plato('b1')">
+        Limonada 
+    </button>
+
+    <div id="b1" class="detalle">
+        <p><strong>Ingredientes:</strong> Limón fresco, agua, azúcar y hielo.</p>
+        <p><strong>Precio:</strong> $8.000</p>
+    </div>
+</div>
+
+<div class="tarjeta">
+    <img src="img14.jpg" alt="Jugo de Maracuyá">
+
+    <button onclick="plato('b2')">
+        Jugo de Maracuyá
+    </button>
+
+    <div id="b2" class="detalle">
+        <p><strong>Ingredientes:</strong> Pulpa de maracuyá, agua, azúcar y hielo.</p>
+        <p><strong>Precio:</strong> $9.000</p>
+    </div>
+</div>
+
+<div class="tarjeta">
+    <img src="img15.jpg" alt="Gaseosa">
+
+    <button onclick="plato('b3')">
+        Gaseosas
+    </button>
+
+    <div id="b3" class="detalle">
+        <p><strong>Presentación:</strong> Coca-Cola, Pepsi, Colombiana o Sprite (400 ml).</p>
+        <p><strong>Precio:</strong> $4.000</p>
+    </div>
+</div>
+
+<div class="tarjeta">
+    <img src="img16.jpg" alt="Café">
+
+    <button onclick="plato('b4')">
+        Café
+    </button>
+
+    <div id="b4" class="detalle">
+        <p><strong>Ingredientes:</strong> Café colombiano recién preparado.</p>
+        <p><strong>Precio:</strong> $1.000</p>
+    </div>
+</div>
+
+</div>
+
+<button class="categoria" onclick="mostrar('adiciones')">
+ADICIONES
+</button>
+
+<div id="adiciones" class="contenido">
+
+<div class="tarjeta">
+    <img src="img17.jpg" alt="Papas a la Francesa">
+
+    <button onclick="plato('ad1')">
+        Papas a la Francesa
+    </button>
+
+    <div id="ad1" class="detalle">
+        <p><strong>Descripción:</strong> Papas fritas crujientes con salsa de tomate.</p>
+        <p><strong>Precio:</strong> $3.000</p>
+    </div>
+</div>
+
+<div class="tarjeta">
+    <img src="img18.jpg" alt="Arroz Blanco">
+
+    <button onclick="plato('ad2')">
+        Arroz Blanco
+    </button>
+
+    <div id="ad2" class="detalle">
+        <p><strong>Descripción:</strong> Porción de arroz blanco recién preparado.</p>
+        <p><strong>Precio:</strong> $2.500</p>
+    </div>
+</div>
+
+<div class="tarjeta">
+    <img src="img19.jpg" alt="Patacones">
+
+    <button onclick="plato('ad3')">
+        Patacones
+    </button>
+
+    <div id="ad3" class="detalle">
+        <p><strong>Descripción:</strong> Patacones crocantes acompañados de hogao.</p>
+        <p><strong>Precio:</strong> $4.000</p>
+    </div>
+</div>
+
+<div class="tarjeta">
+    <img src="img20.jpg" alt="Ensalada">
+
+    <button onclick="plato('ad4')">
+        Ensalada Fresca
+    </button>
+
+    <div id="ad4" class="detalle">
+        <p><strong>Ingredientes:</strong> Lechuga, tomate, pepino, zanahoria y vinagreta.</p>
+        <p><strong>Precio:</strong> $2.000</p>
+    </div>
+</div>
+
+</div>
+
+<button class="categoria" onclick="mostrar('helados')">
+HELADOS
+</button>
+
+<div id="helados" class="contenido">
+
+<div class="tarjeta">
+    <img src="img21.jpg" alt="Helado de Vainilla">
+
+    <button onclick="plato('h1')">
+        Helado de Vainilla
+    </button>
+
+    <div id="h1" class="detalle">
+        <p><strong>Ingredientes:</strong> Helado de vainilla, crema chantilly y salsa de caramelo.</p>
+        <p><strong>Precio:</strong> $3.000</p>
+    </div>
+</div>
+
+<div class="tarjeta">
+    <img src="img22.jpg" alt="Helado de Chocolate">
+
+    <button onclick="plato('h2')">
+        Helado de Chocolate
+    </button>
+
+    <div id="h2" class="detalle">
+        <p><strong>Ingredientes:</strong> Helado de chocolate con salsa de chocolate y chispas.</p>
+        <p><strong>Precio:</strong> $3.500</p>
+    </div>
+</div>
+
+<div class="tarjeta">
+    <img src="img23.jpg" alt="Helado de Fresa">
+
+    <button onclick="plato('h3')">
+        Helado de Fresa
+    </button>
+
+    <div id="h3" class="detalle">
+        <p><strong>Ingredientes:</strong> Helado de fresa con trozos de fruta y crema.</p>
+        <p><strong>Precio:</strong> $2.800</p>
+    </div>
+</div>
+
+<div class="tarjeta">
+    <img src="img24.jpg" alt="Copa Especial">
+
+    <button onclick="plato('h4')">
+        Copa Especial
+    </button>
+
+    <div id="h4" class="detalle">
+        <p><strong>Ingredientes:</strong> Helado de vainilla, chocolate y fresa, crema chantilly, salsa de chocolate y cereza.</p>
+        <p><strong>Precio:</strong> $10.000</p>
+    </div>
+</div>
+
+</div>
+
+<button class="categoria" onclick="mostrar('licores')">
+LICORES
+</button>
+
+<div id="licores" class="contenido">
+
+<div class="tarjeta">
+    <img src="img25.jpg" alt="Cerveza Nacional">
+
+    <button onclick="plato('al1')">
+        Cerveza Nacional
+    </button>
+
+    <div id="al1" class="detalle">
+        <p><strong>Presentación:</strong> Botella de 330 ml bien fría.</p>
+        <p><strong>Precio:</strong> $4.500</p>
+    </div>
+</div>
+
+<div class="tarjeta">
+    <img src="img26.jpg" alt="Cerveza Importada">
+
+    <button onclick="plato('al2')">
+        Cerveza Aguila
+    </button>
+
+    <div id="al2" class="detalle">
+        <p><strong>Presentación:</strong> Botella de 330 ml.</p>
+        <p><strong>Precio:</strong> $4.000</p>
+    </div>
+</div>
+
+<div class="tarjeta">
+    <img src="img27.jpg" alt="Copa de Vino">
+
+    <button onclick="plato('al3')">
+        Copa de Vino
+    </button>
+
+    <div id="al3" class="detalle">
+        <p><strong>Descripción:</strong> Copa de vino tinto o blanco.</p>
+        <p><strong>Precio:</strong> $18.000</p>
+    </div>
+</div>
+
+<div class="tarjeta">
+    <img src="img28.jpg" alt="Whisky">
+
+    <button onclick="plato('al4')">
+        Whisky
+    </button>
+
+    <div id="al4" class="detalle">
+        <p><strong>Descripción:</strong> Copa de whisky con hielo (opcional).</p>
+        <p><strong>Precio:</strong> $25.000</p>
+    </div>
+</div>
+
+</div>
+
+<!-- Aquí irán también Comidas rápidas, Bebidas, Adiciones, Alcoholes y Helados -->
+
+</section>
+
+<section id="nosotros">
+
+<h2>Sobre Nosotros</h2>
+
+<p>
+
+Somos un restaurante dedicado a ofrecer platos preparados con ingredientes frescos y de excelente calidad.
+
+Nuestro compromiso es brindar un servicio amable para que cada cliente disfrute una experiencia inolvidable.
+
+</p>
+
+</section>
+
+<section id="horario">
+
+<h2>Horario de Atención</h2>
+
+<p>
+
+Lunes a Viernes
+
+<br>
+
+7:00 AM - 9:00 PM
+
+<br><br>
+
+Sábados y Domingos
+
+<br>
+
+8:00 AM - 11:00 PM
+
+</p>
+
+</section>
+
+<section id="contacto">
+
+<h2>Contacto</h2>
+
+<p>
+
+📍 Dirección:
+Carrera 4 #9K
+Canalete - Cordoba
+
+</p>
+
+<p>
+
+📱 WhatsApp:
+304 486 5837
+
+</p>
+
+<p>
+
+💳 Nequi
+
+324 864 5225
+
+</p>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 Restaurante Todo en Uno
+Creado por Maryana Romero
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
