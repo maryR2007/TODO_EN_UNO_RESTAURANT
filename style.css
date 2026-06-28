@@ -284,3 +284,15 @@ header h1{
     flex-wrap: wrap;
     gap: 20px;
 }
+
+.inicio p{
+    text-align: justify;
+}
+
+.nosotros p{
+    text-align: justify;
+}
+
+body{
+    text-align: justify;
+}
